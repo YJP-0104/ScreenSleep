@@ -1,0 +1,11 @@
+# App-wide theme. Light/dark still follows the viewer's setting (or the app menu);
+# each mode gets an accent colour (sliders, tags, buttons) matching its charts.
+# Note: putting primaryColor directly under [theme] would lock the app to light mode.
+[theme.light]
+primaryColor = "#2a78d6"
+
+[theme.dark]
+primaryColor = "#3987e5"
+
+[server]
+headless = true
