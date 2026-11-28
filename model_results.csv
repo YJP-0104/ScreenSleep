@@ -1,0 +1,5 @@
+model,R2_train,R2_test,MAE,RMSE,CV R2 mean,CV R2 std,CV MAE mean
+Baseline (mean),0.0,-0.0,7.514,9.36,,,
+Linear Regression,0.242,0.242,6.446,8.149,0.24,0.017,6.374
+Random Forest,0.623,0.206,6.614,8.342,0.208,0.016,6.498
+Gradient Boosting,0.292,0.232,6.483,8.2,0.231,0.015,6.401

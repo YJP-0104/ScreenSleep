@@ -1,0 +1,38 @@
+test,detail,statistic,p,effect_measure,effect_size,effect_label,significant_0.05
+Pearson correlation,Social media (h/day) ~ Mental health score,-0.3998022417906963,0.0,r,-0.3998022417906963,moderate,True
+Pearson correlation,AI tools (h/day) ~ Mental health score,-0.1082316013970662,2.5225058693513806e-40,r,-0.1082316013970662,small,True
+Pearson correlation,Total screen time (h/day) ~ Mental health score,-0.38959394066568076,0.0,r,-0.38959394066568076,moderate,True
+Pearson correlation,Sleep (h/day) ~ Mental health score,0.3105874435642665,0.0,r,0.3105874435642665,moderate,True
+Pearson correlation,Physical activity (h/day) ~ Mental health score,0.24587565949086823,2.1492245671470687e-205,r,0.24587565949086823,small,True
+Pearson correlation,Age (years) ~ Mental health score,0.004314629542202739,0.5972283562754997,r,0.004314629542202739,negligible,False
+Pearson correlation,Social media (h/day) ~ Physical health score,-0.3075420349810759,0.0,r,-0.3075420349810759,moderate,True
+Pearson correlation,AI tools (h/day) ~ Physical health score,-0.022773958084329863,0.0052812629818737135,r,-0.022773958084329863,negligible,True
+Pearson correlation,Total screen time (h/day) ~ Physical health score,-0.2650224629884155,1.6373968952491367e-239,r,-0.2650224629884155,small,True
+Pearson correlation,Sleep (h/day) ~ Physical health score,0.2688673160655005,1.0225065487700879e-246,r,0.2688673160655005,small,True
+Pearson correlation,Physical activity (h/day) ~ Physical health score,0.4225836646953671,0.0,r,0.4225836646953671,moderate,True
+Pearson correlation,Age (years) ~ Physical health score,0.0037416851676611686,0.6467912417955959,r,0.0037416851676611686,negligible,False
+Welch ANOVA,Mental health score by Social media group,1125.694572180432,0.0,eta²,0.12937883666881325,medium,True
+Welch ANOVA,Physical health score by Social media group,629.7257443412198,1.655346615784605e-256,eta²,0.07529139322147872,medium,True
+Welch ANOVA,Mental health score by Sleep category,703.6155418980057,2.1676091363041876e-272,eta²,0.07854243050229669,medium,True
+Welch ANOVA,Physical health score by Sleep category,500.21011341126604,5.080944928043368e-200,eta²,0.05966618783679908,small,True
+Welch ANOVA,Mental health score by Gender,0.08355894506747129,0.9198408027475216,eta²,1.1109447944378401e-05,negligible,False
+Welch ANOVA,Physical health score by Gender,0.8329402154007283,0.43495502429501953,eta²,0.00011167349714714937,negligible,False
+Welch ANOVA,Mental health score by Education level,1.2815772652921487,0.2776455985112554,eta²,0.00017143583208481102,negligible,False
+Welch ANOVA,Physical health score by Education level,0.5272919434461801,0.5902178768937546,eta²,7.077767516001903e-05,negligible,False
+Welch t-test (Holm),Mental health score: Low vs Medium,25.597958486613837,7.353842023920481e-140,Cohen's d,0.48730968597673324,small,True
+Welch t-test (Holm),Mental health score: Low vs High,47.212327881566885,0.0,Cohen's d,1.0441507172137976,large,True
+Welch t-test (Holm),Mental health score: Medium vs High,27.165677172105003,4.005745318652179e-155,Cohen's d,0.5518425721700496,medium,True
+Welch t-test (Holm),Physical health score: Low vs Medium,19.149495904423702,3.010815382034958e-80,Cohen's d,0.364291614362225,small,True
+Welch t-test (Holm),Physical health score: Low vs High,35.343494988955406,2.1115494227670053e-253,Cohen's d,0.7817302875464816,medium,True
+Welch t-test (Holm),Physical health score: Medium vs High,20.012585913129907,1.0538363897335556e-86,Cohen's d,0.4030519058883762,small,True
+Welch t-test (Holm),Mental health score: Under 6h vs 6-8h,-24.54223818811455,8.458659494434158e-129,Cohen's d,-0.45220875533719257,small,True
+Welch t-test (Holm),Mental health score: Under 6h vs Over 8h,-36.96744115410917,1.925616137267314e-260,Cohen's d,-0.8833213410092876,large,True
+Welch t-test (Holm),Mental health score: 6-8h vs Over 8h,-20.11810334946127,6.959102432890218e-85,Cohen's d,-0.4603380965990119,small,True
+Welch t-test (Holm),Mental health score: Female vs Male,0.31930045838754384,1.0,Cohen's d,0.0053203261971890075,negligible,False
+Welch t-test (Holm),Mental health score: Female vs Non-binary,0.31331941046666995,1.0,Cohen's d,0.01335435872930282,negligible,False
+Welch t-test (Holm),Mental health score: Male vs Non-binary,0.18847252767902795,1.0,Cohen's d,0.008018609919381851,negligible,False
+Chi-square,Social media group × Sleep category,877.1079746592642,1.5185724271788128e-188,Cramér's V,0.17098810627830854,small,True
+Chi-square,Social media group × Gender,1.0715185562992156,0.8987643749796946,Cramér's V,0.005976393997217206,negligible,False
+Chi-square,Social media group × Education level,9.158483409916972,0.057257947056436734,Cramér's V,0.01747234329821177,negligible,False
+Chi-square,Sleep category × Gender,1.8671999318714403,0.7601675320050754,Cramér's V,0.00788923302539911,negligible,False
+Chi-square,Sleep category × Education level,7.63407688569079,0.10594034412523654,Cramér's V,0.015952091697424082,negligible,False
