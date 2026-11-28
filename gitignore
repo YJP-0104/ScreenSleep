@@ -1,0 +1,12 @@
+# Virtual environment (everyone creates their own with the setup script)
+.venv/
+venv/
+
+# Python / Jupyter clutter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
