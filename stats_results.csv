@@ -1,16 +1,16 @@
 test,detail,statistic,p,effect_measure,effect_size,effect_label,significant_0.05
-Pearson correlation,Social media (h/day) ~ Mental health score,-0.3998022417906963,0.0,r,-0.3998022417906963,moderate,True
-Pearson correlation,AI tools (h/day) ~ Mental health score,-0.1082316013970662,2.5225058693513806e-40,r,-0.1082316013970662,small,True
+Pearson correlation,Social media (h/day) ~ Mental health score,-0.39980224179069623,0.0,r,-0.39980224179069623,moderate,True
+Pearson correlation,AI tools (h/day) ~ Mental health score,-0.10823160139706618,2.5225058693513806e-40,r,-0.10823160139706618,small,True
 Pearson correlation,Total screen time (h/day) ~ Mental health score,-0.38959394066568076,0.0,r,-0.38959394066568076,moderate,True
-Pearson correlation,Sleep (h/day) ~ Mental health score,0.3105874435642665,0.0,r,0.3105874435642665,moderate,True
+Pearson correlation,Sleep (h/day) ~ Mental health score,0.31058744356426643,0.0,r,0.31058744356426643,moderate,True
 Pearson correlation,Physical activity (h/day) ~ Mental health score,0.24587565949086823,2.1492245671470687e-205,r,0.24587565949086823,small,True
-Pearson correlation,Age (years) ~ Mental health score,0.004314629542202739,0.5972283562754997,r,0.004314629542202739,negligible,False
+Pearson correlation,Age (years) ~ Mental health score,0.004314629542202734,0.5972283562754997,r,0.004314629542202734,negligible,False
 Pearson correlation,Social media (h/day) ~ Physical health score,-0.3075420349810759,0.0,r,-0.3075420349810759,moderate,True
-Pearson correlation,AI tools (h/day) ~ Physical health score,-0.022773958084329863,0.0052812629818737135,r,-0.022773958084329863,negligible,True
-Pearson correlation,Total screen time (h/day) ~ Physical health score,-0.2650224629884155,1.6373968952491367e-239,r,-0.2650224629884155,small,True
+Pearson correlation,AI tools (h/day) ~ Physical health score,-0.02277395808432986,0.0052812629818737135,r,-0.02277395808432986,negligible,True
+Pearson correlation,Total screen time (h/day) ~ Physical health score,-0.2650224629884154,1.6373968952491367e-239,r,-0.2650224629884154,small,True
 Pearson correlation,Sleep (h/day) ~ Physical health score,0.2688673160655005,1.0225065487700879e-246,r,0.2688673160655005,small,True
-Pearson correlation,Physical activity (h/day) ~ Physical health score,0.4225836646953671,0.0,r,0.4225836646953671,moderate,True
-Pearson correlation,Age (years) ~ Physical health score,0.0037416851676611686,0.6467912417955959,r,0.0037416851676611686,negligible,False
+Pearson correlation,Physical activity (h/day) ~ Physical health score,0.42258366469536723,0.0,r,0.42258366469536723,moderate,True
+Pearson correlation,Age (years) ~ Physical health score,0.003741685167661174,0.6467912417955959,r,0.003741685167661174,negligible,False
 Welch ANOVA,Mental health score by Social media group,1125.694572180432,0.0,eta²,0.12937883666881325,medium,True
 Welch ANOVA,Physical health score by Social media group,629.7257443412198,1.655346615784605e-256,eta²,0.07529139322147872,medium,True
 Welch ANOVA,Mental health score by Sleep category,703.6155418980057,2.1676091363041876e-272,eta²,0.07854243050229669,medium,True
